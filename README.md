@@ -81,9 +81,3 @@ This project demonstrates practical use of Unity and C# for building interconnec
 ## Status
 
 Personal gameplay prototype. The repository represents an experimental Unity project and development study rather than a finished commercial game.
-
-## Author
-
-**Pietro Rodrigues**
-
-[GitHub](https://github.com/PietroRodrigues)
