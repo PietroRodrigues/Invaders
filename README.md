@@ -2,6 +2,9 @@
 
 A **3D action game prototype** developed in **Unity and C#**, focused on gameplay systems, environmental hazards, enemy encounters, checkpoints, moving obstacles, and a boss encounter.
 
+<!-- MÍDIA: inserir GIF ou vídeo curto em docs/media/invaders-gameplay.gif mostrando movimentação, combate, obstáculos e encontro com o chefe. -->
+<!-- MÍDIA: inserir captura da arena ou do chefe em docs/media/invaders-boss.png. -->
+
 ## Overview
 
 Invaders is a gameplay prototype built around a player navigating a 3D environment while interacting with hazards and combat challenges. The project goes beyond a basic movement prototype by combining several gameplay systems into a single Unity project.
@@ -73,6 +76,14 @@ Invaders/
 │   └── ProjectSettings/       # Unity project configuration
 └── README.md
 ```
+
+## Running the project
+
+- Install **Unity 6 (6000.0.4f1)**.
+- Clone the repository and open the `invaders/` directory through Unity Hub.
+- Open the project's main scene from the Unity Editor and run it in Play Mode.
+
+The Unity version is recorded in `invaders/ProjectSettings/ProjectVersion.txt`. No prebuilt executable or automated CI workflow is currently documented in this repository.
 
 ## Development Focus
 
