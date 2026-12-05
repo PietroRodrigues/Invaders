@@ -11,16 +11,16 @@ Invaders é um protótipo no qual o jogador explora um ambiente 3D e enfrenta pe
 
 A versão atual do código inclui sistemas de:
 
-- Player projectiles and damage
-- Destructible targets
-- Environmental hazards
-- Moving platforms and obstacles
-- Elevators
-- Checkpoints
-- A boss with health and vulnerability states
-- Boss laser attacks
-- Visual effects and laser impacts
-- Grid-based movement for the boss structure
+- Projéteis do jogador e sistema de dano
+- Alvos destrutíveis
+- Perigos ambientais
+- Plataformas e obstáculos móveis
+- Elevadores
+- Pontos de controle
+- Chefe com estados de vida e vulnerabilidade
+- Ataques de laser do chefe
+- Efeitos visuais e impactos dos lasers
+- Movimentação do chefe baseada em grade
 
 ## Sistemas de jogo
 
@@ -54,13 +54,13 @@ Os alvos são acompanhados por um controlador compartilhado chamado `MoveObstacu
 
 - **Unity 6 — 6000.0.4f1**
 - **C#**
-- **Unity Physics / Colliders** — collision and trigger-based gameplay
-- **Raycasting** — boss laser targeting and impact detection
-- **LineRenderer** — dynamic laser beam rendering
-- **Visual Effect Graph** — laser and impact visual effects
-- **Coroutines** — timed and animated boss movement
-- **Unity GameObjects & Components** — modular gameplay systems
-- **3D assets and materials** — environment and gameplay presentation
+- **Unity Physics / Colliders** — jogabilidade baseada em colisões e gatilhos
+- **Raycasting** — direcionamento do laser do chefe e detecção de impacto
+- **LineRenderer** — renderização dinâmica do feixe de laser
+- **Visual Effect Graph** — efeitos visuais de laser e impacto
+- **Coroutines** — movimentação temporizada e animada do chefe
+- **Unity GameObjects & Components** — sistemas modulares de jogabilidade
+- **Recursos 3D e materiais** — apresentação do ambiente e da jogabilidade
 
 A versão do projeto Unity está configurada como **6000.0.4f1**. fileciteturn12file0
 
