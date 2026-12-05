@@ -2,10 +2,17 @@
 
 Protótipo de jogo de ação em **3D**, desenvolvido com **Unity e C#**, com foco em sistemas de jogabilidade, perigos ambientais, confrontos com inimigos, pontos de controle, obstáculos móveis e um confronto com chefe.
 
-<!-- MÍDIA: inserir GIF ou vídeo curto em docs/media/invaders-gameplay.gif mostrando movimentação, combate, obstáculos e encontro com o chefe. -->
-<!-- ![Demonstração da jogabilidade de Invaders](docs/media/invaders-gameplay.gif) -->
-<!-- MÍDIA: inserir captura da arena ou do chefe em docs/media/invaders-boss.png. -->
-<!-- ![Arena ou chefe de Invaders](docs/media/invaders-boss.png) -->
+<!-- MÍDIA:
+- inserir GIF ou vídeo curto em docs/media/invaders-gameplay.gif mostrando movimentação, combate, obstáculos e encontro com o chefe.
+- inserir captura da arena ou do chefe em docs/media/invaders-boss.png.
+Depois de enviar os arquivos para docs/media/, remova somente os delimitadores HTML que envolvem a galeria abaixo para exibi-la.
+-->
+<!--
+<p align="center">
+  <img src="docs/media/invaders-gameplay.gif" alt="Demonstração da jogabilidade de Invaders" width="46%">
+  <img src="docs/media/invaders-boss.png" alt="Arena ou chefe de Invaders" width="46%">
+</p>
+-->
 
 ## Visão geral
 
