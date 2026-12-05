@@ -24,7 +24,7 @@ A versão atual do código inclui sistemas de:
 
 ## Sistemas de jogo
 
-### Combate
+### Combatee
 
 O combate é implementado por componentes C# associados a `GameObject`s do Unity. Os alvos detectam colisões com objetos identificados pela tag `ProjetilPlayer`, enquanto o núcleo do chefe recebe dano de acordo com o valor configurado no projétil. fileciteturn36file0 fileciteturn45file0
 
