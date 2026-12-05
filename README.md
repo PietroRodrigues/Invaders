@@ -9,8 +9,8 @@ Depois de enviar os arquivos para docs/media/, remova somente os delimitadores H
 -->
 <!--
 <p align="center">
-  <img src="docs/media/invaders-gameplay.gif" alt="Demonstração da jogabilidade de Invaders" width="46%">
-  <img src="docs/media/invaders-boss.png" alt="Arena ou chefe de Invaders" width="46%">
+  <img src="docs/media/invaders-gameplay.gif" alt="Demonstração da jogabilidade de Invaders" width="340">
+  <img src="docs/media/invaders-boss.png" alt="Arena ou chefe de Invaders" width="340">
 </p>
 -->
 
