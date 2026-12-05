@@ -1,15 +1,15 @@
 # Invaders
 
-A **3D action game prototype** developed in **Unity and C#**, focused on gameplay systems, environmental hazards, enemy encounters, checkpoints, moving obstacles, and a boss encounter.
+Protótipo de jogo de ação em **3D**, desenvolvido com **Unity e C#**, com foco em sistemas de jogabilidade, perigos ambientais, confrontos com inimigos, pontos de controle, obstáculos móveis e um confronto com chefe.
 
 <!-- MÍDIA: inserir GIF ou vídeo curto em docs/media/invaders-gameplay.gif mostrando movimentação, combate, obstáculos e encontro com o chefe. -->
 <!-- MÍDIA: inserir captura da arena ou do chefe em docs/media/invaders-boss.png. -->
 
-## Overview
+## Visão geral
 
-Invaders is a gameplay prototype built around a player navigating a 3D environment while interacting with hazards and combat challenges. The project goes beyond a basic movement prototype by combining several gameplay systems into a single Unity project.
+Invaders é um protótipo no qual o jogador explora um ambiente 3D e enfrenta perigos e desafios de combate. O projeto vai além de uma demonstração básica de movimentação ao reunir diferentes sistemas de jogabilidade em um único projeto Unity.
 
-The current codebase includes systems for:
+A versão atual do código inclui sistemas de:
 
 - Player projectiles and damage
 - Destructible targets
@@ -22,35 +22,35 @@ The current codebase includes systems for:
 - Visual effects and laser impacts
 - Grid-based movement for the boss structure
 
-## Gameplay Systems
+## Sistemas de jogo
 
-### Combat
+### Combate
 
-The project uses C# components attached to Unity `GameObject`s to implement combat interactions. Targets detect collisions with objects tagged as `ProjetilPlayer`, while the boss core receives damage based on the projectile's configured damage value. fileciteturn36file0 fileciteturn45file0
+O combate é implementado por componentes C# associados a `GameObject`s do Unity. Os alvos detectam colisões com objetos identificados pela tag `ProjetilPlayer`, enquanto o núcleo do chefe recebe dano de acordo com o valor configurado no projétil. fileciteturn36file0 fileciteturn45file0
 
-### Boss Encounter
+### Encontro com o chefe
 
-The boss is implemented as a state-driven gameplay system. `BossCube` controls movement, recharge/vulnerability timing, laser activation, collision detection, visual effects, and the transition between attack states. Its movement uses a bounded grid and randomized directions, while the attack uses raycasting to determine the laser impact point. fileciteturn34file0
+O chefe é implementado como um sistema de estados. `BossCube` controla a movimentação, os períodos de recarga e vulnerabilidade, a ativação do laser, a detecção de colisões, os efeitos visuais e a transição entre estados de ataque. A movimentação utiliza uma grade delimitada e direções aleatórias; o ataque usa raycasting para determinar o ponto de impacto do laser. fileciteturn34file0
 
-The boss laser combines Unity's **Visual Effect Graph**, `LineRenderer`, `CapsuleCollider`, raycasting, and particle effects to create an attack that can dynamically change its size and impact position. fileciteturn34file0
+O laser do chefe combina **Visual Effect Graph** do Unity, `LineRenderer`, `CapsuleCollider`, raycasting e efeitos de partículas para criar um ataque cujo tamanho e ponto de impacto podem mudar dinamicamente. fileciteturn34file0
 
-### Environmental Hazards
+### Perigos do ambiente
 
-The prototype contains laser hazards that periodically damage the player. Damage is first applied to the player's shield when available and then to health, using a timing controller to prevent damage from being applied every frame. fileciteturn44file0
+O protótipo possui perigos em forma de laser que causam dano periódico ao jogador. Quando disponível, o escudo recebe o dano antes da vida. Um controlador de intervalo impede que o dano seja aplicado a cada quadro. fileciteturn44file0
 
-Moving obstacles are configured through serializable data, allowing each target to define movement axes, distance, and speed. Objects move away from their initial position and return to it, creating reusable environmental movement patterns. fileciteturn35file0
+Os obstáculos móveis são configurados por dados serializáveis, permitindo definir eixos, distância e velocidade de movimento. Os objetos se afastam da posição inicial e retornam a ela, criando padrões reutilizáveis de movimentação do cenário. fileciteturn35file0
 
-The elevator system uses `Vector3.MoveTowards` to move a platform between two vertical positions and reacts to the player's position through trigger events. fileciteturn43file0
+O sistema de elevadores utiliza `Vector3.MoveTowards` para deslocar uma plataforma entre duas posições verticais e reage à posição do jogador por meio de eventos de gatilho. fileciteturn43file0
 
-### Checkpoints
+### Pontos de controle
 
-Checkpoints detect the player through Unity trigger events and store the checkpoint transform in the player component. Activating a checkpoint can also enable a related door, connecting progression logic with the environment. fileciteturn42file0
+Os pontos de controle detectam o jogador por eventos de gatilho do Unity e armazenam a transformação do ponto de controle no componente do personagem. A ativação também pode liberar uma porta relacionada, conectando a progressão à lógica do cenário. fileciteturn42file0
 
-### Target Progression
+### Progressão por objetivos
 
-Targets are tracked through a shared `MoveObstaculos` controller. When all configured targets have been destroyed, the lava hazard is disabled and the platform becomes available, creating a simple gameplay progression mechanism. fileciteturn36file0
+Os alvos são acompanhados por um controlador compartilhado chamado `MoveObstaculos`. Quando todos os alvos configurados são destruídos, o perigo de lava é desativado e a plataforma fica disponível, criando um mecanismo simples de progressão. fileciteturn36file0
 
-## Technologies
+## Tecnologias
 
 - **Unity 6 — 6000.0.4f1**
 - **C#**
@@ -62,9 +62,9 @@ Targets are tracked through a shared `MoveObstaculos` controller. When all confi
 - **Unity GameObjects & Components** — modular gameplay systems
 - **3D assets and materials** — environment and gameplay presentation
 
-The Unity project version is explicitly configured as **6000.0.4f1**. fileciteturn12file0
+A versão do projeto Unity está configurada como **6000.0.4f1**. fileciteturn12file0
 
-## Project Structure
+## Estrutura do projeto
 
 ```text
 Invaders/
@@ -77,18 +77,18 @@ Invaders/
 └── README.md
 ```
 
-## Running the project
+## Como executar o projeto
 
-- Install **Unity 6 (6000.0.4f1)**.
-- Clone the repository and open the `invaders/` directory through Unity Hub.
-- Open the project's main scene from the Unity Editor and run it in Play Mode.
+- Instale o **Unity 6 (6000.0.4f1)**.
+- Clone o repositório e abra a pasta `invaders/` pelo Unity Hub.
+- Abra a cena principal do projeto no Unity Editor e execute em Play Mode.
 
-The Unity version is recorded in `invaders/ProjectSettings/ProjectVersion.txt`. No prebuilt executable or automated CI workflow is currently documented in this repository.
+A versão do Unity está registrada em `invaders/ProjectSettings/ProjectVersion.txt`. Atualmente, o repositório não documenta um executável pré-compilado nem um fluxo de CI automatizado.
 
-## Development Focus
+## Conceitos de desenvolvimento
 
-This project demonstrates practical use of Unity and C# for building interconnected gameplay systems rather than isolated mechanics. The codebase particularly explores **component-based design, collision/trigger events, timed state transitions, procedural movement, physics interactions, and visual effects**.
+O projeto demonstra o uso de Unity e C# na construção de sistemas de jogabilidade integrados, em vez de mecânicas isoladas. O código explora principalmente **arquitetura baseada em componentes, eventos de colisão e gatilho, transições de estado temporizadas, movimentação procedural, interações físicas e efeitos visuais**.
 
-## Status
+## Situação atual
 
-Personal gameplay prototype. The repository represents an experimental Unity project and development study rather than a finished commercial game.
+Protótipo pessoal de desenvolvimento de jogos. O repositório representa um projeto experimental em Unity e um estudo de desenvolvimento, não um jogo comercial finalizado.
